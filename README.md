@@ -1,5 +1,9 @@
 # go-shadowsocks2-socks5
 
+> **Disclaimer.** This project is intended only for network protocol research, weak-network connectivity testing, and diagnostics in environments you are authorized to operate. Do not use it in any way that violates local laws or regulations, bypasses billing systems, or accesses networks without authorization. The authors accept no liability for misuse.
+>
+> **Third-party links.** Upstream `shadowsocks/go-shadowsocks2` is a *Third-party project, not audited or maintained by this repo*.
+
 [<img src="https://img.shields.io/github/license/esrrhs/go-shadowsocks2-socks5">](https://github.com/esrrhs/go-shadowsocks2-socks5)
 [<img src="https://img.shields.io/github/languages/top/esrrhs/go-shadowsocks2-socks5">](https://github.com/esrrhs/go-shadowsocks2-socks5)
 [<img src="https://img.shields.io/github/v/release/esrrhs/go-shadowsocks2-socks5">](https://github.com/esrrhs/go-shadowsocks2-socks5/releases)
